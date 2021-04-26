@@ -2,7 +2,7 @@
 
 * [项目介绍](https://github.com/JamesHoi/PuzzleSolver/wiki/#%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D)
 * [环境配置](https://github.com/JamesHoi/PuzzleSolver/wiki/#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
-* [测试图片](https://github.com/JamesHoi/PuzzleSolver/wiki#%E6%B5%8B%E8%AF%95%E8%BD%AF%E4%BB%B6)
+* [测试图片](https://github.com/JamesHoi/PuzzleSolver/wiki#%E6%B5%8B%E8%AF%95%E5%9B%BE%E7%89%87)
 * [感谢](https://github.com/JamesHoi/PuzzleSolver/wiki/#%E6%84%9F%E8%B0%A2)
 
 ## 基础操作
@@ -10,7 +10,7 @@
 * [开始](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%BC%80%E5%A7%8B)
 * [操作](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C/#%E6%93%8D%E4%BD%9C)
 * [添加拼图原图（背景图）](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C/#%E6%B7%BB%E5%8A%A0%E6%8B%BC%E5%9B%BE%E5%8E%9F%E5%9B%BE%E8%83%8C%E6%99%AF%E5%9B%BE)
-* [修改拼图板](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C/#%E4%BF%AE%E6%94%B9%E6%8B%BC%E5%9B%BE%E6%9D%BF%E5%8F%82%E6%95%B0)
+* [修改拼图板](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E4%BF%AE%E6%94%B9%E6%8B%BC%E5%9B%BE%E6%9D%BF)
 
 ## 进阶操作
 
