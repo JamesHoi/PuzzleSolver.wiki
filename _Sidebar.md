@@ -10,7 +10,7 @@
 * [开始](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%BC%80%E5%A7%8B)
 * [操作](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C/_edit#%E6%93%8D%E4%BD%9C)
 * [添加拼图原图（背景图）](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C/_edit#%E6%B7%BB%E5%8A%A0%E6%8B%BC%E5%9B%BE%E5%8E%9F%E5%9B%BE%E8%83%8C%E6%99%AF%E5%9B%BE)
-* [修改
+* [修改拼图板](https://github.com/JamesHoi/PuzzleSolver/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C/_edit#%E4%BF%AE%E6%94%B9%E6%8B%BC%E5%9B%BE%E6%9D%BF%E5%8F%82%E6%95%B0)
 
 ## 进阶操作
 
