@@ -2,6 +2,7 @@
 
 * [项目介绍](https://github.com/JamesHoi/PuzzleSolver/wiki/%E4%BB%8B%E7%BB%8D#%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D)
 * [环境配置](https://github.com/JamesHoi/PuzzleSolver/wiki/%E4%BB%8B%E7%BB%8D#%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+* [感谢](https://github.com/JamesHoi/PuzzleSolver/wiki/%E4%BB%8B%E7%BB%8D#%E6%84%9F%E8%B0%A2)
 
 ## 基础操作
 
