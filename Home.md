@@ -8,7 +8,7 @@
 # 环境配置
 Python版本为3.7.8, 软件界面用PyQt5库实现
 
-# 测试
+# 测试图片
 可用项目中的[测试图片](https://github.com/JamesHoi/PuzzleSolver/tree/main/test_pic)进行测试
 
 # 感谢
